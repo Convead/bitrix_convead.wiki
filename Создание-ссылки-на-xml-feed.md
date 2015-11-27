@@ -1,0 +1,1 @@
+Инструкция http://convead.ru/help/kak-vygruzit-yml-fayl-v-1s-bitrikse-i-insales
